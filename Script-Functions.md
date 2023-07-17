@@ -1,4 +1,4 @@
-# Functions
+> > # Functions
 All functions are written in **upper cases** and begin with the `^` character.
 
 ### ^OPTS
